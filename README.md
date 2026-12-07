@@ -26,7 +26,7 @@ As implementações corporativas originais das automações são mantidas separa
 | Projeto | Proposta | Tecnologias |
 | --- | --- | --- |
 | **[The AAA Archive](https://github.com/kdduuu/the-aaa-archive)** | Museu digital de videogames com catálogo, histórico de premiações, API e dashboard analítico. **[Acessar site](https://the-aaa-archive.vercel.app)** | React, TypeScript, FastAPI, PostgreSQL, Streamlit |
-| **[Lettermusic](https://github.com/kdduuu/lettermusic)** | Rede social musical em desenvolvimento, com catálogo MusicBrainz, registros de escutas, avaliações, reviews, listas e comunidade. | FastAPI, PostgreSQL, SQLAlchemy, Next.js, React, TypeScript |
+| **[Lettermusic](https://github.com/kdduuu/lettermusic)** | Rede social musical com V1 concluída e publicada em produção, com catálogo MusicBrainz, registros de escutas, avaliações, reviews, listas e comunidade. | FastAPI, PostgreSQL, SQLAlchemy, Next.js, React, TypeScript |
 | **[Corinthians Archive Studies](https://github.com/kdduuu/corinthians-archive-studies)** | Catálogo editorial de peças com autenticação administrativa, CRUD e recomendação por similaridade de conteúdo (TF-IDF). **[Acessar site](https://corinthians-archive-studies-v2.onrender.com)** | Python, Flask, PostgreSQL, HTML, CSS, JavaScript, Scikit-learn |
 | **[Horror Case Files](https://github.com/kdduuu/horror-case-files)** | Sistema desktop fictício de gerenciamento de casos, com orientação a objetos, interface gráfica e persistência local. | Java, JavaFX, FXML, Maven |
 | **[The AAA Archive — Data Quality](https://github.com/kdduuu/the-aaa-archive-data-quality)** | Simulação de tratamento de dados, identificação de inconsistências e acompanhamento de indicadores. | Excel, validação de dados, dashboards |
